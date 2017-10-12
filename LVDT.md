@@ -1,4 +1,4 @@
-# Linear variable differential transformer (LVDT)
+# Linear variable differential transformer
 
 ## Linksammlung
 * [Wikipedia (DE)](https://de.wikipedia.org/wiki/Differentialtransformator)
